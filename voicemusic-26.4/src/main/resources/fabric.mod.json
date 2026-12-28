@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "id": "voicemusic",
+  "version": "1.0.0",
+  "name": "Voice Music",
+  "description": "Plays Spotify through Simple Voice Chat, no mic needed.",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.voicemusic.VoiceMusic"],
+    "voicechat": ["dev.voicemusic.VoiceMusic"]
+  },
+  "mixins": ["voicemusic.mixins.json"],
+  "depends": { "minecraft": ">=26.4 <26.5", "fabric-api": "*", "voicechat": "*" }
+}

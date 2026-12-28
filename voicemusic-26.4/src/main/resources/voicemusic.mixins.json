@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "dev.voicemusic.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": ["MicrophoneManagerMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
