@@ -6,12 +6,12 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-java@v4
-        with: { distribution: temurin, java-version: 21 }
+        with: { distribution: temurin, java-version: 25 }
       - uses: gradle/actions/setup-gradle@v4
-        with: { gradle-version: '9.2.1' }
+        with: { gradle-version: '9.8.0' }
       - run: |
           unzip -o '*.zip' || true
           cd "$(dirname "$(find . -name settings.gradle | head -1)")"
           gradle build
       - uses: actions/upload-artifact@v4
-        with: { name: voicemusic, path: '**/build/libs/*.jar' }
+        with: { name: voicemusic-26.4, path: '**/build/libs/*.jar' }
